@@ -311,7 +311,62 @@ Role Based Access Control
 
 ![HierarchicalRBAC](https://github.com/Leezy016/WisForm/blob/main/img/HierarchicalRBAC.png)  
 
+# WisForm角色访问控制设计
 
+![RoleDesign](https://github.com/Leezy016/WisForm/blob/main/img/RoleDesign.png)  
+
+```Cypher
+// 数字对应用户权限
+// 1: '查看表单',
+// 2: '我填写的',
+// 3: '我发布的',
+// 4: '我可查看',
+// 5: '表项检索'
+// 6: '创建表单',  
+// 7: '填写表单',
+// 8: '管理人员'
+
+create (n:roleControl{name:'rc',dean:[1,2,3,4,5,6,7,8],chair:[1,2,3,4,6,7,8],teacher:[1,2,7]}) 
+```
+
+```json
+// 角色控制访问表
+{
+  "identity": 0,
+  "labels": [
+    "roleControl"
+  ],
+  "properties": {
+    "dean": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "teacher": [
+      1,
+      2,
+      7
+    ],
+    "chair": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "name": "rc"
+  },
+  "elementId": "4:ac49a548-b294-48ff-ada9-1e8a615aeee6:0"
+}
+
+```
 
 # 模糊匹配
 [Cypher 模糊匹配](https://blog.csdn.net/weixin_41824534/article/details/132607927)  
