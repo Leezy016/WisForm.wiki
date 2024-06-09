@@ -297,19 +297,19 @@ Role Based Access Control
 角色在 RBAC 中的作用  
 用户集合和许可权集合通过角色这一媒介被联系在一起。  
 角色之间的关系定义了“权力”之间的“继承关系”。  
-![RBAC](RBAC.png)  
+![RBAC](https://github.com/Leezy016/WisForm/blob/main/img/RBAC.png)  
 
 
-![RBACasForms.png](Pic/RBACasForms.png)  
+![RBACasForms](https://github.com/Leezy016/WisForm/blob/main/img/RBACasForms.png)  
 
 
 ## 角色层次关系  
 
-![roleHierarchy.png](Pic/roleHierarchy.png)  
+![roleHierarchy](https://github.com/Leezy016/WisForm/blob/main/img/roleHierarchy.png)  
 
-![RBACwithGeneralRoleHierarchy.png](Pic/RBACwithGeneralRoleHierarchy.png)  
+![RBACwithGeneralRoleHierarchy](https://github.com/Leezy016/WisForm/blob/main/img/RBACwithGeneralRoleHierarchy.png)  
 
-![HierarchicalRBAC.png](Pic/HierarchicalRBAC.png)  
+![HierarchicalRBAC](https://github.com/Leezy016/WisForm/blob/main/img/HierarchicalRBAC.png)  
 
 
 
@@ -324,5 +324,5 @@ Role Based Access Control
 个人信息完善页面  
 
 数据库管理员  
-- 权限管理  
-- 问卷标题模糊匹配  
+- 权限管理节点  
+- 人员与项目模板节点  
