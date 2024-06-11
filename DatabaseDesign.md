@@ -297,23 +297,23 @@ Role Based Access Control
 角色在 RBAC 中的作用  
 用户集合和许可权集合通过角色这一媒介被联系在一起。  
 角色之间的关系定义了“权力”之间的“继承关系”。  
-![RBAC](https://github.com/Leezy016/WisForm/blob/main/img/RBAC.png)  
+![RBAC](img/RBAC.png)  
 
 
-![RBACasForms](https://github.com/Leezy016/WisForm/blob/main/img/RBACasForms.png)  
+![RBACasForms](img/RBACasForms.png)  
 
 
 ## 角色层次关系  
 
-![roleHierarchy](https://github.com/Leezy016/WisForm/blob/main/img/roleHierarchy.png)  
+![roleHierarchy](img/roleHierarchy.png)  
 
-![RBACwithGeneralRoleHierarchy](https://github.com/Leezy016/WisForm/blob/main/img/RBACwithGeneralRoleHierarchy.png)  
+![RBACwithGeneralRoleHierarchy](img/RBACwithGeneralRoleHierarchy.png)  
 
-![HierarchicalRBAC](https://github.com/Leezy016/WisForm/blob/main/img/HierarchicalRBAC.png)  
+![HierarchicalRBAC](/img/HierarchicalRBAC.png)  
 
 # WisForm角色访问控制设计
 
-![RoleDesign](https://github.com/Leezy016/WisForm/blob/main/img/RoleDesign.png)  
+![RoleDesign](img/RoleDesign.png)  
 
 ```Cypher
 // 数字对应用户权限

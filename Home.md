@@ -1,6 +1,12 @@
 慧集小组软件工程课程设计项目  学科/专业事项数据采集平台  
 
-<img src="https://github.com/Leezy016/WisForm/blob/ebe35fa7941fab8bf82aa2843497fb360597621e/WisFormLogo.png" width="600px">  
+<img src="https://github.com/Leezy016/WisForm/blob/main/WisFormLogo.png" width="600px">  
+
+---
+
+![wisformlogo](img/WisFormLogo.png)
+
+---
 
 ## 项目介绍  
 学科申报、专业评估等工作中，需要频繁采集各种信息。但传统的数据采集工作往往面临着需求多变、任务繁重的挑战。不同的采集任务可能需要不同时间段的数据，涉及的字段也各不相同，从而导致了大量的重复性劳动。  
@@ -34,7 +40,7 @@
 | lmeey         | 后端 测试             |
 | pppopooppp    | 后端 测试             |
 
-goto tasks  
+具体时间安排  [tasks](https://github.com/Leezy016/WisForm/wiki/Tasks)  
 
 ## 开发环境  
 
@@ -51,7 +57,7 @@ goto tasks
 | Git           | 项目版本控制和代码协作                      | 2.4  |
 | Github        | 项目代码(Code)和文档(Wiki)远程仓库          | -    |
 
-[Workflow](https://github.com/Leezy016/WisForm/wiki/Workflow)  
+部分工具使用说明  [Workflow](https://github.com/Leezy016/WisForm/wiki/Workflow)  
 ## 系统设计  
 ### 总体  
 框图  
@@ -60,8 +66,8 @@ goto tasks
 ### 流程  
 后端  流程图  
 ### 界面  
-前端 Web页面截图  说明文字  
+[Pages](https://github.com/Leezy016/WisForm/wiki/Pages)  
 ## 系统测试  
-goto Test  
+[Tests](https://github.com/Leezy016/WisForm/wiki/Tests)  
 ## 部署运行  
 [Deployment](https://github.com/Leezy016/WisForm/wiki/Deployment)  
