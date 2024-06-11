@@ -309,7 +309,7 @@ Role Based Access Control
 
 ![RBACwithGeneralRoleHierarchy](img/RBACwithGeneralRoleHierarchy.png)  
 
-![HierarchicalRBAC](/img/HierarchicalRBAC.png)  
+![HierarchicalRBAC](img/HierarchicalRBAC.png)  
 
 # WisForm角色访问控制设计
 

@@ -61,15 +61,15 @@ git log --after=2.weeks.ago | Out-File -FilePath ./gitlog000000.txt
 ## Git管理本地文件夹并推送
 ```bash
 git init
-git remote add branchName repositoryAddr
+git remote add remoteRepositoryName repositoryAddr
 git remote show
-git pull main main
+git pull remoteRepositoryName remoteBranchName
 git config --global --add safe.directory 'dirAddr'
 
 git add editFileName
 # 如果失败，查看子文件夹中是否存在.git文件夹
 git commit
-git push hostName localBranchName
+git push remoteRepositoryName remoteBranchName
 # 强制推送：-f
 
 git checkout branchName
