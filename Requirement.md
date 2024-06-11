@@ -27,12 +27,12 @@
 ## 4. 采集表示例
 
 ### A）不同采集任务中，关于科研经费的表格  
-![a1](https://github.com/Leezy016/WisForm/blob/main/img/form_a1.png)  
-![a2](https://github.com/Leezy016/WisForm/blob/main/img/form_a2.png)  
+![a1](img/form_a1.png)  
+![a2](img/form_a2.png)  
 
 ### B）不同采集任务中，关于科研论文的表格  
-![b1](https://github.com/Leezy016/WisForm/blob/main/img/form_b1.png)  
-![b2](https://github.com/Leezy016/WisForm/blob/main/img/form_b2.png)  
+![b1](img/form_b1.png)  
+![b2](img/form_b2.png)  
 ### C）不同采集任务中，教师信息的表格  
-![c1](https://github.com/Leezy016/WisForm/blob/main/img/form_c1.png)  
-![c2](https://github.com/Leezy016/WisForm/blob/main/img/form_c2.png)  
+![c1](img/form_c1.png)  
+![c2](img/form_c2.png)  

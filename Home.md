@@ -1,7 +1,5 @@
 慧集小组软件工程课程设计项目  学科/专业事项数据采集平台  
 
-<img src="https://github.com/Leezy016/WisForm/blob/main/WisFormLogo.png" width="600px">  
-
 ---
 
 ![wisformlogo](img/WisFormLogo.png)
@@ -20,7 +18,7 @@
 | 结果查看 | 系统允许用户根据身份有限制地查看填报的数据，支持数据的分级管理。                              |
 | 用户管理 | 系统支持用户管理，区分不同成员的权限。                                           |
 
-[Requirement](https://github.com/Leezy016/WisForm/wiki/Requirement)    
+课程设计题目详情  [Requirement](https://github.com/Leezy016/WisForm/wiki/Requirement)    
 ## 开发团队  
 ### 成员  
 [aoliliaoao](https://github.com/aoliliaoao)  
@@ -29,8 +27,9 @@
 [pppopooppp](https://github.com/pppopooppp)  
 [JasmineHatake](https://github.com/JasmineHatake)  
 ### 分工  
-[Extreme Programming: A Gentle Introduction.](http://www.extremeprogramming.org/)  
+参考  极限编程  [Extreme Programming: A Gentle Introduction.](http://www.extremeprogramming.org/)  
   
+结对编程  测试驱动  持续集成  
 
 | 人员            | 任务                |
 | ------------- | ----------------- |
@@ -40,7 +39,7 @@
 | lmeey         | 后端 测试             |
 | pppopooppp    | 后端 测试             |
 
-具体时间安排  [tasks](https://github.com/Leezy016/WisForm/wiki/Tasks)  
+具体时间安排  [Tasks](https://github.com/Leezy016/WisForm/wiki/Tasks)  
 
 ## 开发环境  
 
@@ -62,12 +61,12 @@
 ### 总体  
 框图  
 ### 数据  
-[DatabaseDesign](https://github.com/Leezy016/WisForm/wiki/DatabaseDesign)  
+数据库设计  [DatabaseDesign](https://github.com/Leezy016/WisForm/wiki/DatabaseDesign)  
 ### 流程  
 后端  流程图  
 ### 界面  
-[Pages](https://github.com/Leezy016/WisForm/wiki/Pages)  
+页面展示及说明  [Pages](https://github.com/Leezy016/WisForm/wiki/Pages)  
 ## 系统测试  
-[Tests](https://github.com/Leezy016/WisForm/wiki/Tests)  
+单元测试说明  [Tests](https://github.com/Leezy016/WisForm/wiki/Tests)  
 ## 部署运行  
-[Deployment](https://github.com/Leezy016/WisForm/wiki/Deployment)  
+Docker 部署步骤  [Deployment](https://github.com/Leezy016/WisForm/wiki/Deployment)  

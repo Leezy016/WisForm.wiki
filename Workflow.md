@@ -38,7 +38,6 @@ cd /mnt/hgfs/shareFileName
 ## 代码比对  
 ```bash
 code --diff file1 file2
-
 ```
 
 ## Markdown插件
@@ -100,6 +99,10 @@ git push main main
 git status
 
 ```
+
+## 分支合并冲突
+[resolving-a-merge-conflict-using-the-command-line](https://docs.github.com/zh/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line)  
+
 
 # Docker
 [Docker: Accelerated Container Application Development](https://www.docker.com/)  
