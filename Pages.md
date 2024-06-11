@@ -44,4 +44,4 @@
 ![PagesFormSearch](img/PagesFormSearch.png)  
   
 # 用户管理
-![PagesUserManage](img\PagesUserManage.png)  
+![PagesUserManage](img/PagesUserManage.png)  
