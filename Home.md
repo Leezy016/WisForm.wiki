@@ -34,7 +34,7 @@
 | 人员            | 任务                |
 | ------------- | ----------------- |
 | aoliliaoao    | 前端 测试 数据库维护       |
-| Leezy         | 任务分配 数据库设计 项目仓库维护 |
+| Leezy         | 数据库设计 文档管理 项目仓库维护 |
 | JasmineHatake | 前端 部署             |
 | lmeey         | 后端 测试             |
 | pppopooppp    | 后端 测试             |
@@ -63,7 +63,8 @@
 ### 数据  
 数据库设计  [DatabaseDesign](https://github.com/Leezy016/WisForm/wiki/DatabaseDesign)  
 ### 流程  
-后端  流程图  
+项目流程图
+![projectFlowChart](img/projectFlowChart.png)    
 ### 界面  
 页面展示及说明  [Pages](https://github.com/Leezy016/WisForm/wiki/Pages)  
 ## 系统测试  
